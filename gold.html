@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Password App</title>
+
+    <style>
+        body {
+            background: black;
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        .container {
+            border: 1px solid gray;
+            border-radius: 15px;
+            padding: 20px;
+            max-width: 400px;
+            margin: auto;
+        }
+
+        h1 {
+            color: #1877f2;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            box-sizing: border-box;
+            border-radius: 8px;
+            border: 1px solid gray;
+            background: black;
+            color: white;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 12px;
+            background: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        #message {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Facebook</h1>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter password..."
+        >
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script>
+
+        function login() {
+
+            let password = document.getElementById("password").value;
+
+            let message = document.getElementById("message");
+
+            if (password === "1234") {
+
+                message.innerHTML = "Login successful!";
+                message.style.color = "green";
+
+            } else {
+
+                message.innerHTML =
+                    "Invalid password, please try again.";
+
+                message.style.color = "red";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+```
